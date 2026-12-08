@@ -1,14 +1,9 @@
-/* ------------------------------
-   COMPETITIVE PROGRAMMING FIELDGUIDE
-   Responsive, plain CSS — no frameworks
---------------------------------- */
-
 :root {
   --ink: #151923;
   --muted: #69717e;
   --paper: #f6f7f9;
   --white: #ffffff;
-  --navy: #111a2b;
+  --navy: linear-gradient(45deg, #00006e, #2b0064);
   --navy-2: #1b2940;
   --blue: #6b8cff;
   --cyan: #7be4df;
@@ -169,6 +164,8 @@ h2 em { color: #536fdd; }
 .final-cta { margin-top: 75px; padding: 38px 42px; background: #e7edff; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
 .final-cta .eyebrow { color: #7382a5; font-size: 8px; }
 .final-cta h2 { font-size: 29px; margin-top: 7px; }
+.parrots_cage {background-color: #0c1422; width: 100%; display: flex; flex-direction: row; justify-content: center;}
+.parrot {width: 120px;}
 .site-footer { min-height: 110px; padding: 28px 8%; background: #0c1422; color: #9ba9bc; display: flex; align-items: center; gap: 25px; flex-wrap: wrap; }
 .site-footer .brand { color: white; }
 .site-footer p { font-size: 10px; margin: 0 auto 0 0; }
@@ -187,6 +184,7 @@ h2 em { color: #536fdd; }
   .uses-grid { gap: 45px; }
   .language-layout { gap: 30px; }
   .language-tag { display: none; }
+  .parrot {width: 150px;}
 }
 @media (max-width: 700px) {
   html { scroll-padding-top: 65px; }
@@ -236,8 +234,9 @@ h2 em { color: #536fdd; }
   .site-footer { padding: 28px 6%; gap: 15px; }
   .site-footer p { flex-basis: 100%; order: 3; }
   .site-footer small { order: 4; }
+  .parrot {width: 100px;}
 }
-@media (max-width: 420px) {
+@media (max-width: 425px) {
   .platform-grid, .benefits-grid { grid-template-columns: 1fr; }
   .platform-card { min-height: 220px; }
   .benefit-card { min-height: auto; }
@@ -250,4 +249,5 @@ h2 em { color: #536fdd; }
   .timeline-year { font-size: 8px; }
   .history-note { margin-left: 88px; }
   .image-stamp { font-size: 7px; padding: 12px 8px; }
+  .parrot { width: 75px;}
 }
