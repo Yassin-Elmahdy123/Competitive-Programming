@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An introduction to competitive programming: what it is, where to practise, popular languages, its history, benefits and real-world uses.">
+  <title>Competitive Programming — Think. Code. Compete.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Competitive Programming home">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span>CP<span class="brand-muted">.FIELDGUIDE</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#meaning">The idea</a>
+      <a href="#history">History</a>
+      <a href="#judges">Platforms</a>
+      <a href="#languages">Languages</a>
+      <a href="#benefits">Why CP?</a>
+    </nav>
+    <a class="nav-cta" href="#start">Start exploring <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="pulse"></span> THE ART OF SOLVING PROBLEMS</p>
+        <h1>Think in<br><span>algorithms.</span><br>Compete in code.</h1>
+        <p class="hero-copy">A world where logic meets creativity, every problem is a new challenge, and a clever solution can make all the difference.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#meaning">Discover competitive programming <span>→</span></a>
+          <a class="text-link" href="#judges">Explore practice platforms</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>01</strong><span>Understand</span></div>
+          <div><strong>02</strong><span>Practise</span></div>
+          <div><strong>03</strong><span>Improve</span></div>
+        </div>
+      </div>
+      <div class="hero-code" aria-label="Decorative code sample">
+        <div class="code-top"><span></span><span></span><span></span><small>solution.cpp</small></div>
+        <pre><span class="code-purple">#include</span> &lt;iostream&gt;
+<span class="code-purple">using namespace</span> std;
+
+<span class="code-blue">int</span> main() {
+  <span class="code-blue">int</span> problem = <span class="code-orange">1</span>;
+  <span class="code-purple">while</span> (problem) {
+    think();
+    test();
+    improve();
+  }
+  <span class="code-purple">return</span> <span class="code-orange">0</span>;
+}</pre>
+        <div class="code-caption"><span class="live-dot"></span> A solution is a process, not just an answer.</div>
+      </div>
+      <div class="hero-bottom">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="meaning">
+      <div class="section-label">01 / THE BIG IDEA</div>
+      <div class="intro-grid">
+        <div>
+          <h2>So, what is <em>competitive programming?</em></h2>
+          <p class="lead">Competitive programming (CP) is a mind sport in which participants solve carefully designed computational problems by writing programs.</p>
+        </div>
+        <div class="intro-description">
+          <p>Each problem gives you a task, a set of constraints, and usually a time limit. Your job is to design an algorithm that produces the correct output for every valid input while using resources efficiently.</p>
+          <p>It combines mathematics, logical reasoning, data structures, algorithms, and programming. Competitions may be individual or team-based, online or in person.</p>
+          <a class="arrow-link" href="#start">See how to get started <span>↗</span></a>
+        </div>
+      </div>
+      <div class="meaning-cards">
+        <article class="meaning-card">
+          <span class="card-number">A / 01</span>
+          <div class="mini-icon">⌘</div>
+          <h3>Understand</h3>
+          <p>Translate a story or task into a precise computational problem.</p>
+        </article>
+        <article class="meaning-card featured-card">
+          <span class="card-number">B / 02</span>
+          <div class="mini-icon">◈</div>
+          <h3>Design</h3>
+          <p>Choose an algorithm and data structures that fit the constraints.</p>
+        </article>
+        <article class="meaning-card">
+          <span class="card-number">C / 03</span>
+          <div class="mini-icon">⌁</div>
+          <h3>Implement</h3>
+          <p>Write, test, debug, and refine your solution until it is reliable.</p>
+        </article>
+      </div>
+      <figure class="wide-image">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85" alt="Person working at a laptop in a collaborative workspace">
+        <figcaption><span>THE WORKSPACE</span> Competitive programming is often a solo challenge, but learning and discussing solutions is a community activity.</figcaption>
+      </figure>
+    </section>
+
+    <section class="dark-section" id="history">
+      <div class="section-wrap history-wrap">
+        <div class="section-label light-label">02 / A BRIEF HISTORY</div>
+        <div class="history-heading">
+          <h2>From university contests<br>to a <em>global community.</em></h2>
+          <p>Competitive programming grew alongside computer science education, programming languages, and the internet. Here are a few important milestones.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-year">1970s</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-copy"><h3>University contests take shape</h3><p>Early collegiate programming contests develop in the United States. The event that became the ACM International Collegiate Programming Contest (ICPC) traces its roots to a 1970 competition at Texas A&amp;M University.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">1989</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-copy"><h3>The International Olympiad in Informatics</h3><p>The first IOI is held in Bulgaria, creating an international competition focused on algorithmic problem-solving for secondary-school students.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">1990s</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-copy"><h3>More formats and wider access</h3><p>Programming contests expand through universities, national olympiads, training camps, and international events. The web gradually makes sharing problems and solutions easier.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">2000s</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-copy"><h3>Online judges become important</h3><p>Online platforms make it possible to submit code, receive automated verdicts, practise archived problems, and compete without being in the same room.</p></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-year">2010s–NOW</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-copy"><h3>A connected global scene</h3><p>Platforms such as Codeforces and AtCoder help popularize frequent online rounds, rating systems, editorials, virtual participation, and communities that learn together.</p></div>
+          </article>
+        </div>
+        <p class="history-note">A quick timeline, not a complete history: many national contests, university leagues, and online communities have also shaped the field.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap platforms-section" id="judges">
+      <div class="section-label">03 / WHERE TO PRACTISE</div>
+      <div class="section-heading-row">
+        <div><h2>Meet the <em>virtual judges.</em></h2></div>
+        <p>A virtual judge is an online system that checks submitted programs against test cases. Many platforms also host contests, rankings, problem archives, and learning resources.</p>
+      </div>
+      <div class="platform-grid">
+        <article class="platform-card platform-codeforces">
+          <div class="platform-top"><span class="platform-symbol">CF</span><span class="platform-type">CONTESTS + PRACTICE</span></div>
+          <h3>Codeforces</h3>
+          <p>Known for regular timed rounds, a large problem archive, user ratings, and an active discussion community. A popular choice for developing contest speed and algorithmic skills.</p>
+          <a href="https://codeforces.com/" target="_blank" rel="noopener noreferrer">Visit Codeforces ↗</a>
+        </article>
+        <article class="platform-card platform-atcoder">
+          <div class="platform-top"><span class="platform-symbol">At</span><span class="platform-type">CONTESTS + PRACTICE</span></div>
+          <h3>AtCoder</h3>
+          <p>Hosts well-organized contests, including beginner-friendly rounds. Its problems are often valued for clear statements and a gradual range of difficulty.</p>
+          <a href="https://atcoder.jp/" target="_blank" rel="noopener noreferrer">Visit AtCoder ↗</a>
+        </article>
+        <article class="platform-card platform-codechef">
+          <div class="platform-top"><span class="platform-symbol">CC</span><span class="platform-type">CONTESTS + LEARNING</span></div>
+          <h3>CodeChef</h3>
+          <p>Offers competitive programming contests, practice problems, learning paths, and community resources for programmers at different levels.</p>
+          <a href="https://www.codechef.com/" target="_blank" rel="noopener noreferrer">Visit CodeChef ↗</a>
+        </article>
+        <article class="platform-card platform-leetcode">
+          <div class="platform-top"><span class="platform-symbol">LC</span><span class="platform-type">INTERVIEW PRACTICE</span></div>
+          <h3>LeetCode</h3>
+          <p>Especially popular for practising data structures and algorithms used in technical interviews, with topic collections and timed contests.</p>
+          <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer">Visit LeetCode ↗</a>
+        </article>
+        <article class="platform-card platform-kattis">
+          <div class="platform-top"><span class="platform-symbol">K</span><span class="platform-type">PROBLEM ARCHIVE</span></div>
+          <h3>Kattis</h3>
+          <p>Used in programming courses and contests. It provides a broad collection of problems and an automated system for evaluating submissions.</p>
+          <a href="https://open.kattis.com/" target="_blank" rel="noopener noreferrer">Visit Kattis ↗</a>
+        </article>
+        <article class="platform-card platform-vjudge">
+          <div class="platform-top"><span class="platform-symbol">VJ</span><span class="platform-type">CONTEST AGGREGATOR</span></div>
+          <h3>Virtual Judge</h3>
+          <p>Helps users organize and participate in virtual contests using problems from several online judges. It is useful for team practice and contest simulations.</p>
+          <a href="https://vjudge.net/" target="_blank" rel="noopener noreferrer">Visit Virtual Judge ↗</a>
+        </article>
+      </div>
+      <div class="platform-tip"><span class="tip-icon">i</span><p><strong>Quick distinction:</strong> an online judge checks your code; a contest platform organizes competitions. Many services do both, while Virtual Judge is especially known for bringing problems from different judges into one contest environment.</p></div>
+    </section>
+
+    <section class="languages-section" id="languages">
+      <div class="section-wrap">
+        <div class="section-label">04 / THE TOOLS OF THE TRADE</div>
+        <div class="section-heading-row">
+          <div><h2>Choose your <em>language.</em></h2></div>
+          <p>The best language depends on the contest rules, the problem, and your familiarity with the language. Algorithmic thinking matters more than the syntax.</p>
+        </div>
+        <div class="language-layout">
+          <div class="language-list">
+            <article class="language-item">
+              <div class="language-rank">01</div><div class="language-main"><h3>C++</h3><p>Fast execution, powerful standard library, and widely used in algorithm-heavy contests.</p></div><span class="language-tag">VERY POPULAR</span>
+            </article>
+            <article class="language-item">
+              <div class="language-rank">02</div><div class="language-main"><h3>Python</h3><p>Readable syntax and quick development; convenient for many problems, though performance limits can matter.</p></div><span class="language-tag">BEGINNER-FRIENDLY</span>
+            </article>
+            <article class="language-item">
+              <div class="language-rank">03</div><div class="language-main"><h3>Java</h3><p>Strong standard libraries, portability, and a good balance of performance and structure.</p></div><span class="language-tag">WIDELY USED</span>
+            </article>
+            <article class="language-item">
+              <div class="language-rank">04</div><div class="language-main"><h3>C</h3><p>A compact language that offers low-level control and helps build a strong understanding of memory and computation.</p></div><span class="language-tag">FOUNDATIONAL</span>
+            </article>
+            <article class="language-item">
+              <div class="language-rank">05</div><div class="language-main"><h3>JavaScript, Kotlin, Rust &amp; others</h3><p>Supported by some platforms and useful for programmers who prefer their ecosystems or language features.</p></div><span class="language-tag">ALTERNATIVES</span>
+            </article>
+          </div>
+          <aside class="language-aside">
+            <div class="terminal-window">
+              <div class="terminal-bar"><span></span><span></span><span></span><b>hello.cpp</b></div>
+              <pre><span class="term-comment">// Your first step</span>
+<span class="term-key">#include</span> &lt;iostream&gt;
+
+<span class="term-key">int</span> main() {
+  std::cout &lt;&lt;
+    <span class="term-string">"Hello, CP!"</span>;
+  <span class="term-key">return</span> <span class="term-number">0</span>;
+}</pre>
+              <div class="terminal-output"><span>OUTPUT</span><strong>Hello, CP!</strong><i>Process finished successfully</i></div>
+            </div>
+            <h3>What should beginners choose?</h3>
+            <p>Start with a language you can read and practise consistently. C++ is a common choice in many competitive programming communities; Python can be an approachable first language. Check each contest's supported languages and time limits.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap benefits-section" id="benefits">
+      <div class="section-label">05 / BEYOND THE SCOREBOARD</div>
+      <div class="benefits-heading">
+        <h2>More than writing code.<br><em>Training the way you think.</em></h2>
+        <p>Competitive programming is not only about winning contests. The habits developed while solving problems can be useful in school, university, and many technical careers.</p>
+      </div>
+      <div class="benefits-grid">
+        <article class="benefit-card">
+          <span class="benefit-icon">◎</span><h3>Problem-solving</h3><p>Break unfamiliar tasks into smaller parts, identify patterns, and build a logical path to a solution.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">⌁</span><h3>Algorithmic thinking</h3><p>Learn to compare approaches and choose efficient algorithms instead of relying on trial and error.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">↗</span><h3>Efficiency awareness</h3><p>Understand time complexity and memory usage, and learn why a correct solution may still be too slow.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">⌘</span><h3>Persistence</h3><p>Practise debugging, learning from failed attempts, and improving a solution step by step.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">◇</span><h3>Academic opportunities</h3><p>Prepare for informatics olympiads, university contests, scholarships, and computer science studies.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">⌬</span><h3>Technical foundations</h3><p>Build skills that support software engineering, research, data processing, and other computing fields.</p>
+        </article>
+      </div>
+      <figure class="wide-image benefits-image">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1800&q=85" alt="A team collaborating around a laptop">
+        <figcaption><span>LEARN TOGETHER</span> Discussing different approaches can reveal ideas you might not discover alone.</figcaption>
+      </figure>
+    </section>
+
+    <section class="uses-section">
+      <div class="section-wrap uses-grid">
+        <div class="uses-image">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85" alt="Technology team working together at computers">
+          <div class="image-stamp"><strong>IDEAS</strong><span>→</span><strong>ALGORITHMS</strong><span>→</span><strong>IMPACT</strong></div>
+        </div>
+        <div class="uses-copy">
+          <div class="section-label light-label">06 / WHERE IT CAN BE USED</div>
+          <h2>From contest problems<br>to <em>real-world computing.</em></h2>
+          <p>Competitive programming is a training environment, not a direct replacement for building complete software. Still, the concepts it teaches appear throughout computer science.</p>
+          <ul class="use-list">
+            <li><span>01</span><div><strong>Software engineering</strong><p>Choosing suitable data structures and designing efficient operations.</p></div></li>
+            <li><span>02</span><div><strong>Search and data processing</strong><p>Sorting, searching, indexing, and processing large collections of information.</p></div></li>
+            <li><span>03</span><div><strong>Networks and routing</strong><p>Using graph algorithms to model connections, paths, and relationships.</p></div></li>
+            <li><span>04</span><div><strong>Optimization and research</strong><p>Exploring ways to reduce cost, time, or resource usage under constraints.</p></div></li>
+            <li><span>05</span><div><strong>Technical interviews and contests</strong><p>Demonstrating clear reasoning and fluency with common algorithmic techniques.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap start-section" id="start">
+      <div class="section-label">07 / YOUR FIRST STEPS</div>
+      <div class="start-heading"><h2>Everyone starts<br>with <em>one problem.</em></h2><p>You do not need to know advanced mathematics or every algorithm before beginning. Build a routine, learn the fundamentals, and increase the difficulty gradually.</p></div>
+      <div class="start-steps">
+        <div><span>01</span><h3>Learn the basics</h3><p>Become comfortable with variables, conditions, loops, functions, arrays, and input/output.</p></div>
+        <div><span>02</span><h3>Practise fundamentals</h3><p>Try implementation, sorting, binary search, prefix sums, and basic number theory.</p></div>
+        <div><span>03</span><h3>Study data structures</h3><p>Explore stacks, queues, sets, maps, trees, and graphs as you encounter them.</p></div>
+        <div><span>04</span><h3>Join a contest</h3><p>Try a beginner round, review the editorial afterwards, and revisit problems you could not solve.</p></div>
+      </div>
+      <div class="final-cta">
+        <div><p class="eyebrow">THE NEXT ACCEPTED SUBMISSION COULD BE YOURS</p><h2>Stay curious. Keep solving.</h2></div>
+        <a class="button button-primary" href="https://codeforces.com/" target="_blank" rel="noopener noreferrer">Find a problem <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>CP<span class="brand-muted">.FIELDGUIDE</span></span></a>
+    <p>An introductory guide to the world of competitive programming.</p>
+    <a href="#home">Back to top ↑</a>
+    <small>Images from Unsplash. External platform names and links are provided for learning and exploration.</small>
+  </footer>
+</body>
+</html>
